@@ -173,6 +173,3 @@ If you found this project useful:
 * 🍴 Fork it
 * 🤝 Contribute
 
-## 📢 License
-
-This project is open-source and available under the MIT License.
