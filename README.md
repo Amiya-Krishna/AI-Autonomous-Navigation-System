@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🚗 AI-Based Autonomous Navigation System
 
 ## 📌 Project Overview
@@ -173,3 +174,6 @@ If you found this project useful:
 * 🍴 Fork it
 * 🤝 Contribute
 
+=======
+# AI-Autonomous-Navigation-System
+AI-based autonomous navigation system using A* path planning and simulation
