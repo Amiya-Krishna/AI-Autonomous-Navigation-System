@@ -163,7 +163,9 @@ Developed an AI-based autonomous navigation system using A* path planning algori
 ## 👨‍💻 Author
 
 Amiya Krishna Chaurasiya
+
 GitHub: https://github.com/Amiya-Krishna
+
 LinkedIn: www.linkedin.com/in/amiya-krishna
 
 ## ⭐ Support
